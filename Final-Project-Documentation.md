@@ -6,4 +6,4 @@ Here is a link to the code:
 [Click Here](https://github.com/twilson20/CC_Tejah/blob/master/The_Girl_and_The_Gift_Tejah_Wilson_Final/The_Girl_and_The_Gift_Tejah_Wilson_Final.pde)
 
 
-![](https://github/twilson20/Wiki-Images/blob/master/image4.png)
+![](https://github/twilson20/Wiki-Images/blob/master/image4.PNG)
