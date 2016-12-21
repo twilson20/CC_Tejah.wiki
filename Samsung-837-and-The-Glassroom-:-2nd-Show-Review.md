@@ -2,7 +2,7 @@ Samsung 837
 
 Samsung 837 is a public space located in the Meatpacking District. Samsung created this place to showcase all their new devices and technology from the latest VR devices and experiences to their new 360 cameras and smart watches. They call the space a  "Digital Playground". They also have an interactive gallery/exhibit that changes ever so often. Currently, the gallery that is up now is HU: The Spectrum of Being in collaboration with Carlos Serrao. The user enters into a runway like tunnel, and as they walk the sensors in the tunnel catch their movement and takes a series of 5 images. In the end, the result is the series of 5 images and various colorful waves that follow the motion that the person made in each of the images. It was cool, however, I wish there would have been more to it. 
 
-
+![](https://github.com/twilson20/Wiki-Images/blob/master/20161204_113552.jpg)
 
 The Glass Room
 
