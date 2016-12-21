@@ -7,3 +7,6 @@ Here is a link to the code:
 
 
 ![](https://github.com/twilson20/Wiki-Images/blob/master/image1.PNG)
+![](https://github.com/twilson20/Wiki-Images/blob/master/image2.PNG)
+![](https://github.com/twilson20/Wiki-Images/blob/master/image3.PNG)
+![](https://github.com/twilson20/Wiki-Images/blob/master/image4.PNG)
